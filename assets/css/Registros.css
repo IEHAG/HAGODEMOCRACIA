@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+	--primary: #2563eb;
+	--primary-dark: #1e40af;
+	--secondary: #f59e0b;
+	--accent: #10b981;
+	--background: #f8fafc;
+	--text: #1e293b;
+	--text-light: #64748b;
+	--white: #ffffff;
+	--shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	--shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+	--radius: 12px;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: 'Nunito', sans-serif;
+	background-color: var(--background);
+	color: var(--text);
+	line-height: 1.6;
+}
+
+.limpiar {
+	clear: both;
+}
+
+#contenedor {
+	margin: 2rem auto;
+	width: 90%;
+	max-width: 1000px;
+	padding: 0 1rem;
+}
+
+/*--HEADER & NAV--*/
+header {
+	width: 100%;
+	background-color: var(--white);
+	box-shadow: var(--shadow);
+	padding: 0.5rem 0;
+}
+
+nav {
+	max-width: 1000px;
+	margin: auto;
+	padding: 0 1rem;
+}
+
+nav ul {
+	display: flex;
+	list-style: none;
+	justify-content: center;
+	gap: 1rem;
+}
+
+nav li {
+	display: block;
+}
+
+nav a {
+	color: var(--text);
+	font-size: 1.1rem;
+	font-weight: 700;
+	padding: 0.5rem 1rem;
+	text-decoration: none;
+	border-radius: var(--radius);
+	transition: all 0.3s ease;
+}
+
+nav a:hover {
+	color: var(--white);
+	background: var(--primary);
+}
+
+/* CARDS & TABLES */
+section {
+	background: var(--white);
+	border-radius: var(--radius);
+	padding: 2rem;
+	box-shadow: var(--shadow-lg);
+	margin-bottom: 2rem;
+}
+
+table {
+	width: 100%;
+	margin: 1.5rem auto;
+	border-collapse: separate;
+	border-spacing: 0 0.5rem;
+}
+
+#tabla_titulo,
+#tabla_Desarrollado {
+	background-color: transparent;
+	width: 100%;
+}
+
+#logo img {
+	max-height: 80px;
+	width: auto;
+}
+
+h1 {
+	font-size: 2.5rem;
+	font-weight: 800;
+	color: var(--primary);
+	margin-bottom: 1.5rem;
+	text-align: center;
+}
+
+h2 {
+	font-size: 1.8rem;
+	font-weight: 700;
+	color: var(--text);
+	margin: 1rem 0;
+}
+
+h3 {
+	font-size: 1.4rem;
+	color: var(--primary-dark);
+	margin: 1rem 0;
+}
+
+/* FORMS */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[readonly] {
+	width: 100%;
+	padding: 0.75rem 1rem;
+	border: 2px solid #e2e8f0;
+	border-radius: 8px;
+	font-size: 1rem;
+	font-family: inherit;
+	transition: border-color 0.3s ease;
+}
+
+input[readonly] {
+	background-color: #f1f5f9;
+	cursor: default;
+}
+
+input:focus {
+	outline: none;
+	border-color: var(--primary);
+}
+
+input[type="submit"],
+button,
+.btn {
+	background-color: var(--primary);
+	color: var(--white);
+	padding: 0.75rem 2rem;
+	border: none;
+	border-radius: 8px;
+	font-weight: 700;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	display: inline-block;
+	text-align: center;
+	width: auto;
+}
+
+input[type="submit"]:hover,
+button:hover {
+	background-color: var(--primary-dark);
+	transform: translateY(-2px);
+	box-shadow: var(--shadow);
+}
+
+/* CANDIDATE CARDS (Specific for Tarjeton.php) */
+.candidate-row {
+	display: flex;
+	align-items: center;
+	background: #f8fafc;
+	margin-bottom: 0.75rem;
+	padding: 1rem;
+	border-radius: 10px;
+	border: 1px solid #e2e8f0;
+	transition: all 0.2s ease;
+}
+
+.candidate-row:hover {
+	border-color: var(--primary);
+	box-shadow: var(--shadow);
+}
+
+.candidate-name {
+	flex-grow: 1;
+	font-weight: 700;
+	font-size: 1.1rem;
+}
+
+input[type="radio"] {
+	width: 25px;
+	height: 25px;
+	cursor: pointer;
+}
+
+/* FOOTER / AUTHOR */
+#tabla_Desarrollado {
+	margin-top: 2rem;
+	border-top: 1px solid #e2e8f0;
+	padding-top: 1rem;
+}
+
+span {
+	display: block;
+	text-align: center;
+	font-size: 0.85rem;
+	color: var(--text-light);
+	font-weight: 600;
+}
+
+/*****************************************
+    RESPONSIVE
+******************************************/
+@media screen and (max-width: 768px) {
+	#contenedor {
+		width: 95%;
+		padding: 0 0.5rem;
+	}
+
+	h1 {
+		font-size: 1.8rem;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+	}
+
+	table {
+		width: 100%;
+	}
+
+	nav ul {
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	section {
+		padding: 1.5rem 1rem;
+	}
+}

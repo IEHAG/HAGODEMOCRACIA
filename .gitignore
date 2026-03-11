@@ -1,0 +1,16 @@
+# XAMPP / PHP Basic Ignore
+# Database Connection (Sensitive)
+includes/Datos_ConexionBBDD.php
+includes/Datos_ConexionSupabase.php
+
+# PowerPoint Temp Files
+~$*.pptx
+
+# OS Metadata
+Thumbs.db
+.DS_Store
+
+# Temporary / Log files
+*.log
+tmp/
+vendor/
